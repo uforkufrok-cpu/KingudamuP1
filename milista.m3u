@@ -55,19 +55,13 @@ http://superxlatino.com:8880/Ceci1234/QV2ap6u7wLma/328111
 
 // FAMILIA
 
-#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Familia",Discovery Home & Health
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Familia",Discovery Home & Health AR
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Warner_TV_logo.svg/960px-Warner_TV_logo.svg.png" group-title="Familia",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Universal Channel FHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel FHD [MX]
-http://superxlatino.com:8880/NJY222/PBSvbRgb5np5/414494
-#EXTINF:-1 tvg-id="" tvg-name="Universal Channel HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel HD [MX]
-http://superxlatino.com:8880/NJY222/PBSvbRgb5np5/414495
-#EXTINF:-1 tvg-id="" tvg-name="Universal Channel SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel SD [MX]
+#EXTINF:-1 tvg-id="" tvg-name="Universal Channel MX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel MX
 http://superxlatino.com:8880/NJY222/PBSvbRgb5np5/414496
-#EXTINF:-1 tvg-id="" tvg-name="Universal AR" tvg-logo="tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal AR
-http://superxlatino.com:8880/NJY222/PBSvbRgb5np5/567912
-#EXTINF:-1 tvg-id="" tvg-name="Universal AR" tvg-logo="tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal AR2
+#EXTINF:-1 tvg-id="" tvg-name="Universal Channel AR" tvg-logo="tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel AR
 http://181.232.188.21:8282/play/a00f/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal MX" tvg-logo="tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png" group-title="Familia",Universal Channel SD2 [MX]
 http://38.134.250.110:8000/play/a006/index.m3u8
