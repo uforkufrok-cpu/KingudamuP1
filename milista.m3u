@@ -19,6 +19,8 @@ https://emitiendoenvivo.com/lpf/5.m3u8
 https://emitiendoenvivo.com/lpf/6.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LPF Play" tvg-logo="https://lpf.vod.immergo.tv/lpf-immergo/uploaded/ea8ec918-af8d-42b2-88dd-427c10e69c48.png" group-title="Deportes",LPF Play 7
 https://emitiendoenvivo.com/lpf/7.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MIPC" tvg-logo="" group-title="Deportes",MIPC
+http://192.168.100.200:8080/2026-12-19_19-29-16.m3u8
 
 //ESPN
 #EXTINF:-1 tvg-id="ESPN.ar" tvg-name="ESPN" tvg-logo="http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png" group-title="Deportes",ESPN 1
