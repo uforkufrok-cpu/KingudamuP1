@@ -5,6 +5,7 @@
 http://138.59.227.20:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="VIAJAR" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Viajar_Tv_logo.svg/1920px-Viajar_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Familia",Viajar
 https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/IZB9ZWDVO0EKYTQQISZ8/hls3/now,-1m/m.m3u8?
+
 #EXTINF:-1 tvg-id="" tvg-name="LPF Play" tvg-logo="https://lpf.vod.immergo.tv/lpf-immergo/uploaded/ea8ec918-af8d-42b2-88dd-427c10e69c48.png" group-title="Deportes",LPF Play 1
 https://emitiendoenvivo.com/lpf/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LPF Play" tvg-logo="https://lpf.vod.immergo.tv/lpf-immergo/uploaded/ea8ec918-af8d-42b2-88dd-427c10e69c48.png" group-title="Deportes",LPF Play 2
@@ -42,6 +43,8 @@ http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
 http://181.232.188.21:8282/play/a05h/index.m3u8
 #EXTINF:-1 tvg-id="TYCSPORTS" tvg-name="TYC SPORTS FANS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/TyC_Sports_Logo.svg/960px-TyC_Sports_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",TYC SPORTS FANS
 https://streams2.sofast.tv/ptnr-hispasat/title-TYC-SPORTS-LATMA/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18a85327-6b17-4d41-8c2f-41ff8511c1dd/sofastplayout/2f7c083c-a970-4cd4-a634-0b56fed45495/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="Deportes",DSports
+https://list.iptvcat.net/my_list/s/57fbcfc08053f4c2a9e66c3fd1627895.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FUT SPORTS" tvg-logo="http://redworld.pro:8880/images/2fcdc22ef23e33323bae9ea84c53d7c7.png" group-title="⭐️ Deporte Argentina",AR | FUT SPORTS
 http://superxlatino.com:8880/Ceci1234/QV2ap6u7wLma/327919
 #EXTINF:-1 tvg-id="FoxSport" tvg-name="FoxSportFHD" tvg-logo="" group-title="Deportes",FOX SPORTS 1
